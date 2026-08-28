@@ -36,7 +36,7 @@ export function WorkCard({ work }: { work: Work }) {
           {work.summary}
         </CardDescription>
       </CardHeader>
-      <CardFooter className="justify-between gap-3">
+      <CardFooter className="mt-auto justify-between gap-3">
         <Button nativeButton={false} render={<Link href={work.href} />}>
           Read more
           <ArrowUpRightIcon data-icon="inline-end" />
